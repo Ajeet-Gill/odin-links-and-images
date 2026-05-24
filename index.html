@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINK AND IMAGES WEBSITE</title>
+</head>
+<body>
+    <h1>Homepage</h1>
+<!--Now we will use anchor elements An anchor element is defined by wrapping the text or another HTML element we want to be a link with an <a> tag.-->
+   <p> <a>The Odin Project</a>
+    <a href="https://www.theodinproject.com/about">About The Odin Project</a></p>
+<!--now this href is the hyper reference that is used to actually used put the link of the website on which i want to go
+ If the href attribute is present, the browser will give the text a blue color and underline it to signify it is a link.
+ now what this does is it opens the link in the same tab but we want it another tab -->
+    <a href="https://www.theodinproject.com/about" target="_blank" rel="noreferrer">About The Odin Project</a>
+  <p>  <a href = "about.html">About</a></p><!--this is another webpage on the same directory-->
+<!--here target tells where the link needs to be open blank means new and if nothing is given then it opens on self and blank is  written as _blank
+and here rel="noreferrer" means the website i reached wont know from where i came-->
+<!--now we will learn about absolute links ...doirectly connect to  another website on internet contains shceme//domain/path-->
+<!--make sure you are using the right directory-->
+
+<!--now time for a image element is <img> -->
+<!-- to copy an image to the directory make a new directory inside the old directory and then there is a command cp WHERE-IT-IS WHERE-YOU-WANT-IT-->
+<!-- "." means paste the image in the directory currently opened and btw the code is  cp /mnt/c/Users/Asus/Downloads/dog.jpg .  
+   also instead of "."the name of directory casn be used-->
+ <!--to rremane something in the termiinal mv is used-->
+ <img src="./images/dog.jpg">
+ <!--<img> — the image tag, used to display images. Notice it has no closing tag — it's self closing!
+src — stands for source — tells the browser where to find the image
+"./images/dog.jpg" — the path to the image:
+
+./ — means "start from current directory"
+images/ — go into the images folder
+dog.jpg — the image file-->
+
+<!--The alt attribute is used to describe an image. It will be used in place of the image if it cannot be loaded. 
+It is also used with screen readers to describe what the image is to visually impaired users
+only  seen when image is unloaded basically.-->
+<img src="./images/dog.jpg" alt =  "dog">
+<img src="./images/dog.jpg" alt = "dog" width = "120" height = "120">
+<!--mentioning height and width of  photo-->
+
+</body>
+</html>
